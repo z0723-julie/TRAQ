@@ -1,0 +1,8 @@
+collected_plots
+collected_results
+__MACOSX
+**.pyc
+run/collected_data
+run/data
+run/dpr_ft
+run/finetuned_models
